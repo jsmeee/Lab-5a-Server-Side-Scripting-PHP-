@@ -1,11 +1,11 @@
 LAB 5A - SERVER-SIDE SCRIPTING (PHP)
 
-Student Information
+Student Information :
 NAME : ALYEA VANEESA ANAK JERMAN
 MATRIC NUMBER : AI250106
 SUBJECT : BIC 21203 WEB DEVELOPMENT
 
-Project Description
+Project Description : 
 This repository contains the solutions for Lab 5a : Server-Side Scripting (PHP). The lab demonstrate the use of PHP variables, associatives arrays, foreach loop and function integrated with HTML.
 
 Files Included
