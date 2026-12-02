@@ -15,13 +15,13 @@ lab5a_q3.php : Calculate rectangle area using PHP function
 
 Output Screenshot
 Question 1
-
+![Q1 Output](q1-output.png)
 
 Question 2
-
+![Q2 Output](q2-output.png)
 
 Question 3
-
+![Q3 Output](q3-output.png)
 
 Application Involves
 HTML
